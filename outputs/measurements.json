@@ -1,0 +1,105 @@
+{
+  "gt_declared_dims": {
+    "body_length_m": 1.6,
+    "body_height_m": 0.95,
+    "body_width_m": 0.55,
+    "leg_length_m": 0.55,
+    "head_length_m": 0.45,
+    "head_width_m": 0.28
+  },
+  "gt_analytic": {
+    "body_length_m": 1.6,
+    "withers_height_m": 1.1,
+    "body_width_m": 0.55,
+    "heart_girth_m": 1.5836244751571649,
+    "body_volume_m3": 0.2534218073895767
+  },
+  "gt_empirical_from_mesh": {
+    "body_length_m": 1.8380806311640363,
+    "withers_height_m": 1.0999898367153365,
+    "body_width_m": 0.5498460554216559,
+    "heart_girth_m": 1.2860710663977502,
+    "body_volume_m3": 0.28484636953769926
+  },
+  "reconstructed": {
+    "body_length_m": 1.8378555289599472,
+    "withers_height_m": 1.0679818570276407,
+    "body_width_m": 0.5425197897611126,
+    "heart_girth_m": 1.2617066462865791,
+    "body_volume_m3": 0.27182100659098735
+  },
+  "errors_vs_analytic": [
+    {
+      "measurement": "body_length_m",
+      "gt": 1.6,
+      "recon": 1.8378555289599472,
+      "abs_error": 0.2378555289599471,
+      "pct_error": 14.865970559996695
+    },
+    {
+      "measurement": "withers_height_m",
+      "gt": 1.1,
+      "recon": 1.0679818570276407,
+      "abs_error": -0.03201814297235939,
+      "pct_error": -2.9107402702144896
+    },
+    {
+      "measurement": "body_width_m",
+      "gt": 0.55,
+      "recon": 0.5425197897611126,
+      "abs_error": -0.0074802102388874525,
+      "pct_error": -1.360038225252264
+    },
+    {
+      "measurement": "heart_girth_m",
+      "gt": 1.5836244751571649,
+      "recon": 1.2617066462865791,
+      "abs_error": -0.32191782887058573,
+      "pct_error": -20.327914472188073
+    },
+    {
+      "measurement": "body_volume_m3",
+      "gt": 0.2534218073895767,
+      "recon": 0.27182100659098735,
+      "abs_error": 0.018399199201410643,
+      "pct_error": 7.260306202901545
+    }
+  ],
+  "errors_vs_empirical": [
+    {
+      "measurement": "body_length_m",
+      "gt": 1.8380806311640363,
+      "recon": 1.8378555289599472,
+      "abs_error": -0.00022510220408911152,
+      "pct_error": -0.01224659028948892
+    },
+    {
+      "measurement": "withers_height_m",
+      "gt": 1.0999898367153365,
+      "recon": 1.0679818570276407,
+      "abs_error": -0.03200797968769575,
+      "pct_error": -2.909843220304136
+    },
+    {
+      "measurement": "body_width_m",
+      "gt": 0.5498460554216559,
+      "recon": 0.5425197897611126,
+      "abs_error": -0.007326265660543285,
+      "pct_error": -1.332421245602108
+    },
+    {
+      "measurement": "heart_girth_m",
+      "gt": 1.2860710663977502,
+      "recon": 1.2617066462865791,
+      "abs_error": -0.024364420111171015,
+      "pct_error": -1.89448474098831
+    },
+    {
+      "measurement": "body_volume_m3",
+      "gt": 0.28484636953769926,
+      "recon": 0.27182100659098735,
+      "abs_error": -0.013025362946711916,
+      "pct_error": -4.5727677582311665
+    }
+  ]
+}

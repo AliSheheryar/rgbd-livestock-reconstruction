@@ -1,0 +1,21 @@
+{
+  "n_frames": 30,
+  "n_pose_graph_nodes": 30,
+  "n_pose_graph_edges": 55,
+  "timings_s": {
+    "point_clouds": 1.0807061195373535,
+    "pose_graph_build": 4.1126487255096436,
+    "pose_graph_opt": 0.016965389251708984,
+    "tsdf_fuse": 0.643378734588623
+  },
+  "mesh": {
+    "vertices": 80631,
+    "triangles": 157599
+  },
+  "pose_error": {
+    "translation_m_mean": 0.0692367579878116,
+    "translation_m_max": 0.12513021342881814,
+    "rotation_deg_mean": 1.8101764639808875,
+    "rotation_deg_max": 2.520906831237132
+  }
+}
